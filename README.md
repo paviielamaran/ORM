@@ -48,5 +48,9 @@ admin.site.register(car,caradmin)
 # OUTPUT
 Include the screenshot of your admin page.
 
+![alt text](./image.png)
+
+
+
 # RESULT
 Thus the program for creating a database using ORM hass been executed successfully
